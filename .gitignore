@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env.local
+.env
+.env.*
+!.env.example
+
+.neon
+.agents/
+skills-lock.json
+
+drizzle.config.json.old
